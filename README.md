@@ -14,11 +14,15 @@ Estudante de **Ciência da Computação e Inteligência Artificial** na Universi
 - Construindo com **Python**, um projeto de cada vez
 - Também gosto de **jogos e design de personagens** — criar mundos é meu hobby
 
+![Mapa-múndi pontilhado em azul](mapa-pontilhado.svg)
+
 ## `> estudando_agora`
 
 - Fundamentos de programação e lógica
 - Inteligência artificial e suas aplicações
 - Desenvolvimento de jogos em Python
+
+![Cubos isométricos sobre grade pontilhada](cubos.svg)
 
 ## `> projetos`
 
