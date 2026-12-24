@@ -1,4 +1,4 @@
-![Guilherme Fernandes — Ciência da Computação e IA na UFMA](banner-dither.svg)
+![Guilherme Fernandes — Ciência da Computação e IA na UFMA](banner-dither-anim.svg)
 
 Estudante de **Ciência da Computação e Inteligência Artificial** na Universidade Federal do Maranhão (UFMA), em São Luís. Meu foco é entender como a tecnologia funciona por dentro — da lógica da programação aos modelos de IA — e construir coisas com o que aprendo.
 
@@ -16,11 +16,16 @@ Estudante de **Ciência da Computação e Inteligência Artificial** na Universi
 
 ![Mapa-múndi pontilhado em azul](mapa-mundi.svg)
 
+<details>
+<summary><b><code>> estudando_agora</code></b> — clica pra abrir</summary>
+
 ## `> estudando_agora`
 
 - Fundamentos de programação e lógica
 - Inteligência artificial e suas aplicações
 - Desenvolvimento de jogos em Python
+
+</details>
 
 ![Cubos isométricos sobre grade pontilhada](cubos.svg)
 
