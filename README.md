@@ -14,7 +14,7 @@ Estudante de **Ciência da Computação e Inteligência Artificial** na Universi
 - Construindo com **Python**, um projeto de cada vez
 - Também gosto de **jogos e design de personagens** — criar mundos é meu hobby
 
-![Mapa-múndi pontilhado em azul](mapa-pontilhado.svg)
+![Mapa-múndi pontilhado em azul](mapa-mundi.svg)
 
 ## `> estudando_agora`
 
