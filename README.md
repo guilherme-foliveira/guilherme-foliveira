@@ -19,7 +19,7 @@ Estudante de **Ciência da Computação e Inteligência Artificial** na Universi
 
 ## Projetos
 
-Em construção. Os primeiros projetos estão a caminho.
+- 🌳 **[Guardião da Mata](https://github.com/guilherme-foliveira/guardiao-da-mata)** — jogo estilo Bomberman em Python/Pygame com folclore brasileiro: Curupira, Boitatá e Mula Sem Cabeça, sementes explosivas de urucum e guaraná, poderes da floresta e bestiário dentro do jogo.
 
 ---
 
